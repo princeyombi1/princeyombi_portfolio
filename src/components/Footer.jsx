@@ -3,7 +3,7 @@ import React from 'react'
 
 export default function Footer() {
  return (
-    <footer className='py-12 px-4 bg-card relative border-t border-border mt-12 pt-8 flex flex-wrap justify-between items-center'>
+    <footer className='text-white py-12 px-4 bg-card relative border-t border-border mt-12 pt-8 flex flex-wrap justify-between items-center'>
         <p className='text-sm text-muted-foreground flex items-center gap-2'>
             <CopyrightIcon size={16}/> {new Date().getFullYear} LIPYSoft.co, All rights reserved.
         </p>
